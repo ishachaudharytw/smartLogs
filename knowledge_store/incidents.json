@@ -1,0 +1,18 @@
+[
+  {
+    "id": "113b65f1-fd4f-43de-a326-d8d3d0bd896c",
+    "summary": "1 error(s) detected",
+    "severity": "HIGH",
+    "events": [
+      {
+        "timestamp": "2026-06-09 10:15:23",
+        "level": "ERROR",
+        "message": "Failed to connect to DB",
+        "raw": "2026-06-09 10:15:23 ERROR Failed to connect to DB\n"
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": null
+  }
+]
