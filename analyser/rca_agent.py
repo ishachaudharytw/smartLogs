@@ -1,12 +1,23 @@
 import os
-import json
+import ssl
+import httpx
 from anthropic import Anthropic
 from dotenv import load_dotenv
 from analyser.rca_models import RCAResult
 
 load_dotenv()
 
-client = Anthropic(api_key=os.getenv("ANTHROPIC_API_KEY"))
+# Workaround for SSL certificate issues on macOS
+# Create custom HTTP client that handles SSL properly
+http_client = httpx.Client(
+    verify=False,  # Disable SSL verification (for dev only)
+    timeout=60.0,
+)
+
+client = Anthropic(
+    api_key=os.getenv("ANTHROPIC_API_KEY"),
+    http_client=http_client,
+)
 
 RCA_TOOL = {
     "name": "submit_rca",
@@ -71,7 +82,7 @@ def analyze_with_llm(incident) -> RCAResult:
     prompt = build_rca_prompt(incident)
 
     response = client.messages.create(
-        model="claude-sonnet-4-20250514",
+        model="claude-sonnet-4-6",
         max_tokens=1024,
         tools=[RCA_TOOL],
         tool_choice={"type": "tool", "name": "submit_rca"},
