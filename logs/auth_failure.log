@@ -1,0 +1,8 @@
+2026-06-09 14:22:10 INFO Login attempt from IP 192.168.1.105
+2026-06-09 14:22:11 WARN Invalid credentials for user admin@company.com
+2026-06-09 14:22:15 WARN Invalid credentials for user admin@company.com
+2026-06-09 14:22:18 WARN Invalid credentials for user admin@company.com
+2026-06-09 14:22:20 ERROR Authentication failed: max attempts exceeded for admin@company.com
+2026-06-09 14:22:20 WARN Suspicious activity detected: 5 failed logins from 192.168.1.105
+2026-06-09 14:22:21 ERROR Account locked: admin@company.com (too many failed attempts)
+2026-06-09 14:22:25 INFO Security alert sent to security-team@company.com

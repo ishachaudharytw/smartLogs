@@ -1,18 +1,513 @@
 [
   {
-    "id": "113b65f1-fd4f-43de-a326-d8d3d0bd896c",
-    "summary": "1 error(s) detected",
-    "severity": "HIGH",
+    "id": "4ffdcb29-6fb2-443e-9309-d9aba2552a45",
+    "summary": "Connection pool exhausted (2 occurrences)",
+    "severity": "MEDIUM",
     "events": [
       {
-        "timestamp": "2026-06-09 10:15:23",
+        "timestamp": "2026-06-09 10:15:31",
+        "level": "WARN",
+        "message": "Database query taking longer than expected (2.5s)",
+        "raw": "2026-06-09 10:15:31 WARN Database query taking longer than expected (2.5s)\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:32",
+        "level": "WARN",
+        "message": "Connection pool utilization at 80%",
+        "raw": "2026-06-09 10:15:32 WARN Connection pool utilization at 80%\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:33",
         "level": "ERROR",
-        "message": "Failed to connect to DB",
-        "raw": "2026-06-09 10:15:23 ERROR Failed to connect to DB\n"
+        "message": "Failed to acquire database connection: pool exhausted",
+        "raw": "2026-06-09 10:15:33 ERROR Failed to acquire database connection: pool exhausted\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:34",
+        "level": "WARN",
+        "message": "Retrying database connection (attempt 1/3)",
+        "raw": "2026-06-09 10:15:34 WARN Retrying database connection (attempt 1/3)\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:35",
+        "level": "ERROR",
+        "message": "Connection pool exhausted - all 10 connections in use",
+        "raw": "2026-06-09 10:15:35 ERROR Connection pool exhausted - all 10 connections in use\n"
       }
     ],
     "root_cause": "Database connection pool exhausted due to retry storm",
     "suggested_fix": "Increase pool size, add backoff, and cap retries",
-    "confidence": null
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "694d8d04-4f0c-43d0-9732-d324dd8c4372",
+    "summary": "Errors: request_timeout_user_123 (1 occurrence)",
+    "severity": "MEDIUM",
+    "events": [
+      {
+        "timestamp": "2026-06-09 10:15:31",
+        "level": "WARN",
+        "message": "Database query taking longer than expected (2.5s)",
+        "raw": "2026-06-09 10:15:31 WARN Database query taking longer than expected (2.5s)\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:32",
+        "level": "WARN",
+        "message": "Connection pool utilization at 80%",
+        "raw": "2026-06-09 10:15:32 WARN Connection pool utilization at 80%\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:33",
+        "level": "ERROR",
+        "message": "Request timeout for user_123 after 5000ms",
+        "raw": "2026-06-09 10:15:33 ERROR Request timeout for user_123 after 5000ms\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:34",
+        "level": "WARN",
+        "message": "Retrying database connection (attempt 1/3)",
+        "raw": "2026-06-09 10:15:34 WARN Retrying database connection (attempt 1/3)\n"
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "3c91b853-89fe-4d9d-8a55-255987f9657f",
+    "summary": "Errors: service_unavailable:_database (1 occurrence)",
+    "severity": "MEDIUM",
+    "events": [
+      {
+        "timestamp": "2026-06-09 10:15:31",
+        "level": "WARN",
+        "message": "Database query taking longer than expected (2.5s)",
+        "raw": "2026-06-09 10:15:31 WARN Database query taking longer than expected (2.5s)\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:32",
+        "level": "WARN",
+        "message": "Connection pool utilization at 80%",
+        "raw": "2026-06-09 10:15:32 WARN Connection pool utilization at 80%\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:34",
+        "level": "WARN",
+        "message": "Retrying database connection (attempt 1/3)",
+        "raw": "2026-06-09 10:15:34 WARN Retrying database connection (attempt 1/3)\n"
+      },
+      {
+        "timestamp": "2026-06-09 10:15:35",
+        "level": "ERROR",
+        "message": "Service unavailable: database connection failed",
+        "raw": "2026-06-09 10:15:35 ERROR Service unavailable: database connection failed\n"
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "c2eb8ff2-da97-4b7f-bc2a-dbeceb9f24df",
+    "summary": "Authentication failures (1 occurrence)",
+    "severity": "MEDIUM",
+    "events": [
+      {
+        "timestamp": "2026-06-09 14:22:11",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:11 WARN Invalid credentials for user admin@company.com\n"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:15",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:15 WARN Invalid credentials for user admin@company.com\n"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:18",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:18 WARN Invalid credentials for user admin@company.com\n"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:20",
+        "level": "ERROR",
+        "message": "Authentication failed: max attempts exceeded for admin@company.com",
+        "raw": "2026-06-09 14:22:20 ERROR Authentication failed: max attempts exceeded for admin@company.com\n"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:20",
+        "level": "WARN",
+        "message": "Suspicious activity detected: 5 failed logins from 192.168.1.105",
+        "raw": "2026-06-09 14:22:20 WARN Suspicious activity detected: 5 failed logins from 192.168.1.105\n"
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "f8c56989-31ea-4643-8386-469d9b055bcb",
+    "summary": "Errors: account_locked:_admin@company.com (1 occurrence)",
+    "severity": "MEDIUM",
+    "events": [
+      {
+        "timestamp": "2026-06-09 14:22:11",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:11 WARN Invalid credentials for user admin@company.com\n"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:15",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:15 WARN Invalid credentials for user admin@company.com\n"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:18",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:18 WARN Invalid credentials for user admin@company.com\n"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:20",
+        "level": "WARN",
+        "message": "Suspicious activity detected: 5 failed logins from 192.168.1.105",
+        "raw": "2026-06-09 14:22:20 WARN Suspicious activity detected: 5 failed logins from 192.168.1.105\n"
+      },
+      {
+        "timestamp": "2026-06-09 14:22:21",
+        "level": "ERROR",
+        "message": "Account locked: admin@company.com (too many failed attempts)",
+        "raw": "2026-06-09 14:22:21 ERROR Account locked: admin@company.com (too many failed attempts)\n"
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "6ab76b68-c4f3-49b7-a447-1413ae71655b",
+    "summary": "Authentication failures (1 occurrence)",
+    "severity": "HIGH",
+    "events": [
+      {
+        "timestamp": "2026-06-09 14:22:11",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:11 WARN Invalid credentials for user admin@company.com",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 14:22:15",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:15 WARN Invalid credentials for user admin@company.com",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 14:22:18",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:18 WARN Invalid credentials for user admin@company.com",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 14:22:20",
+        "level": "ERROR",
+        "message": "Authentication failed: max attempts exceeded for admin@company.com",
+        "raw": "2026-06-09 14:22:20 ERROR Authentication failed: max attempts exceeded for admin@company.com",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 14:22:20",
+        "level": "WARN",
+        "message": "Suspicious activity detected: 5 failed logins from 192.168.1.105",
+        "raw": "2026-06-09 14:22:20 WARN Suspicious activity detected: 5 failed logins from 192.168.1.105",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "87fc9044-7190-4a62-981e-26479a86ee10",
+    "summary": "Errors: account_locked:_admin@company.com (1 occurrence)",
+    "severity": "HIGH",
+    "events": [
+      {
+        "timestamp": "2026-06-09 14:22:11",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:11 WARN Invalid credentials for user admin@company.com",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 14:22:15",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:15 WARN Invalid credentials for user admin@company.com",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 14:22:18",
+        "level": "WARN",
+        "message": "Invalid credentials for user admin@company.com",
+        "raw": "2026-06-09 14:22:18 WARN Invalid credentials for user admin@company.com",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 14:22:20",
+        "level": "WARN",
+        "message": "Suspicious activity detected: 5 failed logins from 192.168.1.105",
+        "raw": "2026-06-09 14:22:20 WARN Suspicious activity detected: 5 failed logins from 192.168.1.105",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 14:22:21",
+        "level": "ERROR",
+        "message": "Account locked: admin@company.com (too many failed attempts)",
+        "raw": "2026-06-09 14:22:21 ERROR Account locked: admin@company.com (too many failed attempts)",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "1c2ac1a8-6696-4fd6-be81-ad712f8a1e5b",
+    "summary": "Connection pool exhausted (2 occurrences)",
+    "severity": "MEDIUM",
+    "events": [
+      {
+        "timestamp": "2026-06-09 10:15:31",
+        "level": "WARN",
+        "message": "Database query taking longer than expected (2.5s)",
+        "raw": "2026-06-09 10:15:31 WARN Database query taking longer than expected (2.5s)",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:32",
+        "level": "WARN",
+        "message": "Connection pool utilization at 80%",
+        "raw": "2026-06-09 10:15:32 WARN Connection pool utilization at 80%",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:33",
+        "level": "ERROR",
+        "message": "Failed to acquire database connection: pool exhausted",
+        "raw": "2026-06-09 10:15:33 ERROR Failed to acquire database connection: pool exhausted",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:34",
+        "level": "WARN",
+        "message": "Retrying database connection (attempt 1/3)",
+        "raw": "2026-06-09 10:15:34 WARN Retrying database connection (attempt 1/3)",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:35",
+        "level": "ERROR",
+        "message": "Connection pool exhausted - all 10 connections in use",
+        "raw": "2026-06-09 10:15:35 ERROR Connection pool exhausted - all 10 connections in use",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "d6eb2b19-92b6-4708-862f-2ff7aac143b7",
+    "summary": "HTTP 500 Server errors (1 occurrence)",
+    "severity": "MEDIUM",
+    "events": [
+      {
+        "timestamp": "2026-06-09 10:15:31",
+        "level": "WARN",
+        "message": "Database query taking longer than expected (2.5s)",
+        "raw": "2026-06-09 10:15:31 WARN Database query taking longer than expected (2.5s)",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:32",
+        "level": "WARN",
+        "message": "Connection pool utilization at 80%",
+        "raw": "2026-06-09 10:15:32 WARN Connection pool utilization at 80%",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:33",
+        "level": "ERROR",
+        "message": "Request timeout for user_123 after 5000ms",
+        "raw": "2026-06-09 10:15:33 ERROR Request timeout for user_123 after 5000ms",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:34",
+        "level": "WARN",
+        "message": "Retrying database connection (attempt 1/3)",
+        "raw": "2026-06-09 10:15:34 WARN Retrying database connection (attempt 1/3)",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
+  },
+  {
+    "id": "e4711ec9-3c9d-459c-b1f4-7e2f345a6d23",
+    "summary": "Errors: service_unavailable:_database (1 occurrence)",
+    "severity": "MEDIUM",
+    "events": [
+      {
+        "timestamp": "2026-06-09 10:15:31",
+        "level": "WARN",
+        "message": "Database query taking longer than expected (2.5s)",
+        "raw": "2026-06-09 10:15:31 WARN Database query taking longer than expected (2.5s)",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:32",
+        "level": "WARN",
+        "message": "Connection pool utilization at 80%",
+        "raw": "2026-06-09 10:15:32 WARN Connection pool utilization at 80%",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:34",
+        "level": "WARN",
+        "message": "Retrying database connection (attempt 1/3)",
+        "raw": "2026-06-09 10:15:34 WARN Retrying database connection (attempt 1/3)",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      },
+      {
+        "timestamp": "2026-06-09 10:15:35",
+        "level": "ERROR",
+        "message": "Service unavailable: database connection failed",
+        "raw": "2026-06-09 10:15:35 ERROR Service unavailable: database connection failed",
+        "source_ip": null,
+        "http_status": null,
+        "http_method": null,
+        "http_path": null,
+        "user_agent": null
+      }
+    ],
+    "root_cause": "Database connection pool exhausted due to retry storm",
+    "suggested_fix": "Increase pool size, add backoff, and cap retries",
+    "confidence": 0.78,
+    "category": null,
+    "severity_assessment": null
   }
 ]

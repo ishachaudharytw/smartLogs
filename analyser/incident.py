@@ -14,6 +14,8 @@ class Incident:
     root_cause: Optional[str] = None
     suggested_fix: Optional[str] = None
     confidence: Optional[float] = None
+    category: Optional[str] = None
+    severity_assessment: Optional[str] = None
 
     def to_dict(self) -> dict:
         return {
@@ -27,4 +29,6 @@ class Incident:
             "root_cause": self.root_cause,
             "suggested_fix": self.suggested_fix,
             "confidence": self.confidence,
+            "category": self.category,
+            "severity_assessment": self.severity_assessment,
         }
